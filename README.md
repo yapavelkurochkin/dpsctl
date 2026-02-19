@@ -29,7 +29,7 @@ The tool communicates with the DPS5015 using Modbus RTU over a serial (usually U
 Install dependencies using pip:
 
 ```bash
-pip install pyserial modbus-tk
+pip install pyserial modbus_tk
 ```
 
 ### Required Modules
