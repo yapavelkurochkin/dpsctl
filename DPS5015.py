@@ -2,8 +2,8 @@
 #modbus registers of DPS5015 according to DPS5015 CNC Communication Protocol V1.2.pdf
 U_SET = 0	#r/w 2 Bytes
 I_SET = 1	#r/w 2 Bytes
-UOUT = 2	#r   2 Bytes
-IOUT = 3	#r   2 Bytes
+U_OUT = 2	#r   2 Bytes
+I_OUT = 3	#r   2 Bytes
 POWER = 4	#r   2 Bytes
 UIN = 5		#r   2 Bytes
 LOCK = 6	#r/w 2 Bytes : Key lock function reading and writing value are 0 and 1, 0 represents not lock, 1 represents lock
